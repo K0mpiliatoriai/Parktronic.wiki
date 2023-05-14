@@ -1,6 +1,6 @@
 `Menu` - user interface which allows the user to select what level need to be started after click.
 
-![image](https://github.com/K0mpiliatoriai/Parktronic/assets/118486133/85837c09-26b6-462b-8526-d18670332354)
+![image](https://github.com/K0mpiliatoriai/Parktronic/assets/118486133/ad75739e-f2b6-4853-8a63-cda8e7971ef1)
 
 ## Buttons and what they do
 * Back button - clicking on it takes you back to the MainMenu.
