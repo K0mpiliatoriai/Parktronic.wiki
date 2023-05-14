@@ -4,4 +4,4 @@
 
 ## Buttons and what they do
 * Back button - clicking on it takes you back to the MainMenu.
-* 
+* Buttons with numbers (1, 2, ...) - by clicking on it you are taken to the level marked with that number.
