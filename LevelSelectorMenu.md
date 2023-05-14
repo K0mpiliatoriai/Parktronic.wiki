@@ -3,3 +3,5 @@
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/118486133/85837c09-26b6-462b-8526-d18670332354)
 
 ## Buttons and what they do
+* Back button - clicking on it takes you back to the MainMenu.
+* 
