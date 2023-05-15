@@ -12,3 +12,6 @@ This is the menu which is displayed when the game is started. It serves as the p
 
 ## Features
 At the corner of the screen you can see the name of our project, also the background and the text throughout the whole game is changed according to the theme of our game/project. At this point the user should hear background music, which was custom made by our own DJ. 
+
+## Conclusion
+The main menu screen serves as the gateway to a game, providing players with access to game features, settings and options. By designing an intuitive and visually appealing main menu, we as developers can create a positive and engaging user experience that enhances the overall enjoyment of the game.
