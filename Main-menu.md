@@ -11,3 +11,5 @@ This is the menu which is displayed when the game is started. Here you can see a
 * Options - After pressing the button the user is redirected to the "Options" menu where fine-tune adjustments can be made.
 * Quit - This button closes the game.
 
+## Features
+At the corner of the screen you can see the name of our project, also the background and the text throughout the whole game is changed according to the theme of our game/project. At this point the user should hear background music, which was custom made by our own DJ. 
