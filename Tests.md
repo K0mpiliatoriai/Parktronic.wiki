@@ -16,5 +16,7 @@
 | 12   | "Options menu" continuously pressing full-screen button  | Mouse left click | Game screen mode changes | Game screen mode changes | + |
 | 13   | "Options menu" pressing various clicks on buttons while holding `ctrl` keyboard button | Various mouse clicks | Nothing happens | Nothing happens | + | 
 | 14   | "Pause menu" crashing the car object and pausing the game with pause button | Keyboard buttons and left mouse click | Visuals pause whenever I crash | Visuals pause whenever I crash | + |  
-| 15   |  |  |  |  |  |  
-| 16   |  |  |  |  |  |  
+| 15   | "Level 1 environment" trying to drive backwards while already driving frontwards | While pressing w button press the s button | Nothing happens | Nothing happens | + |  
+| 16   | "Level 1 environment" trying to drive frontwards while already driving backwards | While pressing s button press the w button | Nothing happens | Nothing happens | + |  
+| 17   |  |  |  |  |  | 
+| 18   |  |  |  |  |  | 
