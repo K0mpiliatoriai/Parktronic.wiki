@@ -3,6 +3,7 @@ This is the settings menu, which is displayed after clicking `Options button` in
 ![](https://i.imgur.com/SCIiTsq.png)
 
 ### Interaction
+
 ***
 
 
@@ -11,3 +12,13 @@ This is the settings menu, which is displayed after clicking `Options button` in
 * **Graphics drop-down list** - after choosing what graphics you like, the game changes its graphics depending on what you chose.
 * **Volume slider** - sliding on the volume slider allows to change music volume, if you fully slide to the left, it will mute the background music.
 * **Resolution drop-down list** - after choosing which resolution you like, the game will change its resolution, in windowed mode it will change the window to the resolution that was selected
+
+### Conclusion
+
+***
+
+
+The options menu screen allows users to change the game experience, by
+different settings. Design is visually appealing and has the same theme.
+The whole menu is simple to understand, so the users of the game has
+better experience.
