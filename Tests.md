@@ -7,10 +7,10 @@
 | 3   | Pressing "Options" button | - | "Options" screen should load | "Options" menu opens successfully  | + | 
 | 4   | Pressing "Quit" button | - | The game should close | The game successfully closes | + |
 | 5   | The application shouldn't quit or crash when pressing random keys or key combinations while in home screen | Various keys and/or key combinations apart from "Windows" shortcuts | The game shouldn't close or crash | The game closed only for the "Windows" shortcuts | + |
-| 6   | LevelSelectorMenu Back button test | Mouse left click | After pressing the button, it returns to the main menu | After pressing the button, it returns to the main menu | + |      
-| 7   | LevelSelectorMenu pressing random keys on keyboard | Random keys on keyboard | Nothing happens | Nothing happens | + |
-| 8   | LevelSelectorMenu level selection buttons test | Button press with mouse | After pressing the button goes to level numbered with chosen number | Jumps to level numbered with chosen number | + |
-| 9   | LevelSelectorMenu pressing right click on buttons | Mouse right click | Nothing happens | Nothing happens | + |
+| 6   | "LevelSelectorMenu" Back button test | Mouse left click | After pressing the button, it returns to the main menu | After pressing the button, it returns to the main menu | + |      
+| 7   | "LevelSelectorMenu" pressing random keys on keyboard | Random keys on keyboard | Nothing happens | Nothing happens | + |
+| 8   | "LevelSelectorMenu" level selection buttons test | Button press with mouse | After pressing the button goes to level numbered with chosen number | Jumps to level numbered with chosen number | + |
+| 9   | "LevelSelectorMenu" pressing right click on buttons | Mouse right click | Nothing happens | Nothing happens | + |
 | 10   |  |  |  |  |  | 
 | 11  |  |  |  |  |  | 
 | 12   |  |  |  |  |  |  
