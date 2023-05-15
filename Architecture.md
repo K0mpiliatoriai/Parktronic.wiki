@@ -1,2 +1,2 @@
 `Architecture` - How the game architecture looks.
-![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/0257c085-c9f8-457d-99e3-7eb8f3c769ae)
+![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/b61aa4fa-d525-4f88-96e9-5aa3eeebaca7)
