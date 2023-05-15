@@ -1,4 +1,4 @@
-`Tests` - testing different parts of game scenes and trying to find if there is any bugs.
+`Tests` - testing different parts of game scenes and trying to find if there are any bugs.
 
 | No. | Action      | Inputs   | Expected Output | Actual Output | Test Result |
 | --- | ----------- | -------- | --------------- | ------------- | ----------- |
