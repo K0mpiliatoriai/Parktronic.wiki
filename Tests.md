@@ -1,3 +1,5 @@
+`Tests` - testing different parts of game scenes and trying to find if there is any bugs.
+
 | No. | Action      | Inputs   | Expected Output | Actual Output | Test Result |
 | --- | ----------- | -------- | --------------- | ------------- | ----------- |
 | 1   | LevelSelectorMenu Back button test | Button press with mouse | After pressing the button, it returns to the main menu | After pressing the button, it returns to the main menu | + |      
