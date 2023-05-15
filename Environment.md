@@ -10,12 +10,14 @@ The road is a smooth shade of gray and the parking spot lines are painted in vib
 ###  level 6
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/b09b300d-92aa-4cae-8d0b-d5d27f8b9f41)
 ## Level 4
+Level 4 is quite a bit different than the other levels. The road has a dark gray color and the parking spot lines are white instead of yellow. It's also one of the 2 levels that have `collectables` in them.
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/1a2e8123-9298-4d97-be63-4a06e41d1b1e)
 ## Level 5
+Level 5 is the most unique level. While it maintains the familiar map layout of the previous levels, the whole level is covered in darkness. This type of change gives the user a more thrilling and unique experience, while still maintaining the same idea of the game.
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/c26bb5bf-f093-4a2e-830d-31f4209fb6b9)
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/21777583-34cc-44b1-96e9-6f709a3da502)
 ## Collectables
-
+`level 2` and `level 4` have collectables in them. The collectables are like an in game currency, that are used to buy different cars later on.
 
 
 
