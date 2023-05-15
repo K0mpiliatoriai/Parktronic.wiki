@@ -4,7 +4,10 @@ This is the menu which is displayed when the game is started. Here you can see a
 
 
 
-
-![image](https://github.com/K0mpiliatoriai/Parktronic/assets/118486133/3b5b61c9-272c-4e42-8c09-22873009c30d)
+![image](https://github.com/K0mpiliatoriai/Parktronic/assets/59112653/77ad0678-8799-431d-bbda-e0fc1f7b5b5e)
 
 ## Buttons
+* Play - By pressing this the game redirects the user to the "Level select" menu where the user can start the gaming experience.
+* Options - After pressing the button the user is redirected to the "Options" menu where fine-tune adjustments can be made.
+* Quit - This button closes the game.
+
