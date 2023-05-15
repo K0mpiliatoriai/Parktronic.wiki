@@ -11,6 +11,10 @@
 | 7   | "LevelSelectorMenu" pressing random keys on keyboard | Random keys on keyboard | Nothing happens | Nothing happens | + |
 | 8   | "LevelSelectorMenu" level selection buttons test | Mouse left click | After pressing the button the game goes to the level numbered with the chosen number | Jumps to level numbered with chosen number | + |
 | 9   | "LevelSelectorMenu" pressing right click on buttons | Mouse right click | Nothing happens | Nothing happens | + |
-| 10   |  |  |  |  |  | 
-| 11  |  |  |  |  |  | 
-| 12   |  |  |  |  |  |  
+| 10   | "Pause menu" pressing right click on buttons | Mouse right click | Nothing happens | Nothing happens | + |
+| 11   | "Pause menu" pressing middle click on buttons and some keyboard buttons | Mouse middle click, keyboard buttons | Nothing happens | Nothing happens | + |
+| 12   | "Options menu" continuously pressing full-screen button  | Mouse left click | Nothing happens | Nothing happens | + |
+| 13   | "Options menu" pressing various clicks on buttons while holding `ctrl` keyboard button | Various mouse clicks | Nothing happens | Nothing happens | + | 
+| 14   | "Pause menu" crashing the car object and pausing the game with pause button | Keyboard buttons and left mouse click | Visuals pause whenever I crash | Visuals pause whenever I crash | + |  
+| 15   |  |  |  |  |  |  
+| 16   |  |  |  |  |  |  
