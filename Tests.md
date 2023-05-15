@@ -26,7 +26,7 @@
 | 22   | "Level 1-6 environment" trying to get outside the map bounds | Trying many key combinations while at the corners of the map | The car object should stay in the map bounds and not go out of them | The car object never goes outside the map boundaries | + | 
 | 23   | "Level 1-6 environment" gently touching other car objects to see if the health bar goes down | - | The health bar should start going down and turning red indicating amount of lives left | When cars collide the health bar decreases as it should | + | 
 | 24   | "Level 1-6 environment" trying to get the health bar to go lower than it should  | - | When the health bar runs out the level should fail | After hitting obstacles a certain amount of times the game prompt's level failed screen | + | 
-| 25   |  |  |  |  |  | 
-| 25   |  |  |  |  |  | 
-| 25   |  |  |  |  |  | 
-| 25   |  |  |  |  |  | 
+| 25   | "Level 1-6 environment" trying to get the car object to move after health bar has run out | - | The car shouldn't drive after the health bar has run out | After the health bar runs out, the game goes into level failed screen, the car freezes and only the Retry button works | + | 
+| 26   |  |  |  |  |  | 
+| 27   |  |  |  |  |  | 
+| 28   |  |  |  |  |  | 
