@@ -1,6 +1,5 @@
 ## About
-This is the menu which is displayed when the game is started. Here you can see a couple of buttons which redirect the user to other menus.
-
+This is the menu which is displayed when the game is started. It serves as the primary navigation hub for players to access various game features and corresponding menus. First impressions are really important so we tried our best to make the main menu as nice as we possibly can.
 
 
 
