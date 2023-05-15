@@ -1,0 +1,1 @@
+`Architecture` - How the game architecture looks.
