@@ -1,4 +1,4 @@
-# Kompiliatoriai - Parktronic!
+# Kompiliatoriai - Parktronic
 ## Team members
 * IFF-1/1 Arūnas Skrudupis
 * IFF-1/1 Grigas Kazlauskas
