@@ -1,4 +1,6 @@
+These are the environments of all the levels. Some levels are more distinguished than others, which can be seen in the pictures below. Each level has 'obstacles', an 'ending zone' and a 'car' which the user must use to get to the 'ending zone'.
 ## Levels 1,2,3 and 6
+All of these levels have similar chracterestics
 ### level 1
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/fcf33f08-90e8-45a7-b748-b4ee5058f8af)
 ### level 2
