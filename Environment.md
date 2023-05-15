@@ -1,4 +1,4 @@
-These are the environments of all the levels. Some levels are more distinguished than others, which can be seen in the pictures below. Each level has 'obstacles', an 'ending zone' and a 'car' which the user must use to get to the 'ending zone'.
+These are the environments of all the levels. Some levels are more distinguished than others, which can be seen in the pictures below. Each level has `obstacles`, an `ending zone` and a `car` which the user must use to get to the `ending zone`.
 ## Levels 1,2,3 and 6
 All of these levels have similar chracterestics
 ### level 1
