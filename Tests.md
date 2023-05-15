@@ -20,6 +20,6 @@
 | 16   | "Level 1 environment" trying to drive frontwards while already driving backwards | While pressing s button press the w button | Nothing happens | Nothing happens | + |  
 | 17   | "Level 1 environment" trying to drive frontwards and trying to turn left and right at the same time | While pressing the w button press the a and d buttons | car drives forwards without turning | car drives forwards without turning | + | 
 | 18   | "Level 1 environment" trying to drive backwards and trying to turn left and right at the same time | While pressing the s button press the a and d buttons | car drives backwards without turning | car drives backwards without turning | + |  
-| 19   |  |  |  |  |  | 
-| 20   |  |  |  |  |  | 
+| 19   | "Level 1 environment" trying to turn  left while driving, while already turning right | While pressing the w button press the d button and then the a button | car turns right, not taking in the left input | car turns right, not taking in the left input | + |
+| 19   | "Level 1 environment" trying to turn  right while driving, while already turning left | While pressing the w button press the a button and then the d button | car turns left, not taking in the right input | car turns left, not taking in the right input | + | 
 | 21   |  |  |  |  |  | 
