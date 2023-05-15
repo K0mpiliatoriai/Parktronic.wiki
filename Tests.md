@@ -13,7 +13,7 @@
 | 9   | "LevelSelectorMenu" pressing right click on buttons | Mouse right click | Nothing happens | Nothing happens | + |
 | 10   | "Pause menu" pressing right click on buttons | Mouse right click | Nothing happens | Nothing happens | + |
 | 11   | "Pause menu" pressing middle click on buttons and some keyboard buttons | Mouse middle click, keyboard buttons | Nothing happens | Nothing happens | + |
-| 12   | "Options menu" continuously pressing full-screen button  | Mouse left click | Nothing happens | Nothing happens | + |
+| 12   | "Options menu" continuously pressing full-screen button  | Mouse left click | Game screen mode changes | Game screen mode changes | + |
 | 13   | "Options menu" pressing various clicks on buttons while holding `ctrl` keyboard button | Various mouse clicks | Nothing happens | Nothing happens | + | 
 | 14   | "Pause menu" crashing the car object and pausing the game with pause button | Keyboard buttons and left mouse click | Visuals pause whenever I crash | Visuals pause whenever I crash | + |  
 | 15   |  |  |  |  |  |  
