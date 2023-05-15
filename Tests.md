@@ -28,5 +28,6 @@
 | 24   | "Level 1-6 environment" trying to get the health bar to go lower than it should  | - | When the health bar runs out the level should fail | After hitting obstacles a certain amount of times the game prompt's level failed screen | + | 
 | 25   | "Level 1-6 environment" trying to get the car object to move after health bar has run out | - | The car shouldn't drive after the health bar has run out | After the health bar runs out, the game goes into level failed screen, the car freezes and only the Retry button works | + | 
 | 26   | "Level 2, 4 environment" trying to see if all collectables need to be collected in order to complete a level | - | The user should be able to complete a level disregarding the amount of coins collected | The level is successfully completed after collecting 0 out of 3 collectables | + | 
-| 27   |  |  |  |  |  | 
+| 27  | "Level 1-6 environment" trying to see blue areas outside the map bounds | Trying many key combinations while at the corners of the map | The camera should not show blue areas around the map | When map bounds are reached no blue areas are seen | + |
 | 28   |  |  |  |  |  | 
+| 29   |  |  |  |  |  | 
