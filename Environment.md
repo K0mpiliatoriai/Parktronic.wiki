@@ -13,7 +13,7 @@ One of the levels that has `collectables`.
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/b09b300d-92aa-4cae-8d0b-d5d27f8b9f41)
 ## Level 4
 
-Level 4 is quite a bit different than the other levels. The road has a dark gray color and the parking spot lines are white instead of yellow. It's also one of the 2 levels that have `collectables` in them.
+Level 4 is quite a bit different than the other levels. The goal of this level is to park the car diagonally. Also the road has a dark gray color and the parking spot lines are white instead of yellow. It's also one of the 2 levels that have `collectables` in them.
 
 ![image](https://github.com/K0mpiliatoriai/Parktronic/assets/126514870/1a2e8123-9298-4d97-be63-4a06e41d1b1e)
 ## Level 5
